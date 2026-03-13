@@ -1,0 +1,30 @@
+[
+  {
+    "variable": "smoker_yes",
+    "coefficient": 23449.311323595663
+  },
+  {
+    "variable": "age",
+    "coefficient": 3757.824368298402
+  },
+  {
+    "variable": "bmi",
+    "coefficient": 2152.5175093548073
+  },
+  {
+    "variable": "children",
+    "coefficient": 579.1490433559709
+  },
+  {
+    "variable": "region_northwest",
+    "coefficient": -452.1251342531556
+  },
+  {
+    "variable": "region_southwest",
+    "coefficient": -755.7450765052587
+  },
+  {
+    "variable": "region_southeast",
+    "coefficient": -798.6009639504057
+  }
+]
