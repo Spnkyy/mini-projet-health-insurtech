@@ -31,5 +31,3 @@ streamlit run app.py
 ## Identifiants de démonstration
 - utilisateur : `ADMIN`
 - mot de passe : `ADMIN`
-
-À remplacer en production via `st.secrets`.
